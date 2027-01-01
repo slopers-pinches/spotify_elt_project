@@ -1,3 +1,4 @@
 # Excluding files
 .env
 .vscode/
+Pipfile.lock
